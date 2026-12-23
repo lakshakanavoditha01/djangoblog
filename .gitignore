@@ -3,6 +3,7 @@ venv/
 __pycache__/
 *.pyc
 db.sqlite3
+<<<<<<< HEAD
 media/
 
 venv/
@@ -11,3 +12,6 @@ venv/
 __pycache__/
 *.pyc
 db.sqlite3
+=======
+media/
+>>>>>>> a05a5c79aa06cde29b1914b33b8cbb7c3a77c1f0
